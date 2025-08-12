@@ -25,7 +25,7 @@ export function Navbar({ onRegisterClick }: NavbarProps) {
           href="#hero"
           onClick={handleClick}
           className="absolute left-4 font-decorative text-xl tracking-wide hover:opacity-90 focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 focus:ring-offset-background"
-          style={{ color: '#d15319' }}
+          style={{ color: '#FF1800' }}
         >
           MISSION VEERANGANA
         </a>
@@ -48,7 +48,8 @@ export function Navbar({ onRegisterClick }: NavbarProps) {
         {/* Register button - positioned absolutely to right */}
         <button
           onClick={onRegisterClick}
-          className="absolute right-4 inline-flex items-center rounded-md bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground shadow-[var(--shadow-elevate)] hover:opacity-95 focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 focus:ring-offset-background"
+          className="absolute right-4 inline-flex items-center rounded-md px-4 py-2 text-sm font-semibold text-primary-foreground shadow-[var(--shadow-elevate)] hover:opacity-95 focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 focus:ring-offset-background"
+          style={{ backgroundColor: '#FF1800' }}
         >
           Register
         </button>

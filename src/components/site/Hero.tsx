@@ -41,12 +41,13 @@ export function Hero({ onRegisterClick }: HeroProps) {
       <div className="absolute inset-0 pointer-events-none" style={{ background: 'var(--gradient-hero)' }} />
       <div className="relative z-10 container text-center animate-enter px-6">
         <p className="uppercase tracking-[0.3em] text-secondary/90 mb-2">{siteConfig.tagline}</p>
-        <h1 className="font-decorative text-5xl md:text-7xl lg:text-8xl font-bold leading-none mb-4" style={{ color: '#d15319' }}>MISSION VEERANGANA</h1>
+        <h1 className="font-decorative text-5xl md:text-7xl lg:text-8xl font-bold leading-none mb-4" style={{ color: '#FF1800' }}>MISSION VEERANGANA</h1>
         <p className="max-w-2xl mx-auto text-muted-foreground">Practical self‑defence workshops that build awareness, confidence, and the courage to act.</p>
         <div className="mt-8 flex items-center justify-center gap-4">
           <button
             onClick={onRegisterClick}
-            className="inline-flex items-center rounded-md bg-primary px-6 py-3 text-sm md:text-base font-semibold text-primary-foreground shadow-[var(--shadow-elevate)] hover:opacity-95 focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 focus:ring-offset-background"
+            className="inline-flex items-center rounded-md px-6 py-3 text-sm md:text-base font-semibold text-primary-foreground shadow-[var(--shadow-elevate)] hover:opacity-95 focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 focus:ring-offset-background"
+            style={{ backgroundColor: '#FF1800' }}
           >
             Register now
           </button>
