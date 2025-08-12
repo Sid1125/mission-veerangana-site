@@ -9,8 +9,9 @@ export function Footer() {
           <p className="text-sm text-muted-foreground mt-2">{siteConfig.tagline}. Practical self‑defence for everyday safety.</p>
         </div>
         <div className="md:justify-self-end text-sm text-muted-foreground">
-          <p>Contact: info@example.com</p>
-          <p>Partners: Universities and community organizations</p>
+          <p><b>Contact</b></p>
+          <p>Email: <a href="">mission.veerangana.auh@gmail.com</a></p>
+          <p>Phone No: ________________</p>
         </div>
       </div>
       <div className="text-center text-xs text-muted-foreground pb-6">© {new Date().getFullYear()} Mission Veerangana</div>

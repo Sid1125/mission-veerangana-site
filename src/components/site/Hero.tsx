@@ -20,8 +20,8 @@ export function Hero({ onRegisterClick }: HeroProps) {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
   
-  // More gradual opacity fade - starts fading later and over longer distance
-  const opacity = Math.max(0.2, 1 - (scrollY / (window.innerHeight * 1.5)));
+  // Fixed opacity at 70%
+  const opacity = 0.7;
   // More subtle scale effect with smaller range
   const scale = Math.max(0.95, 1 - (scrollY / (window.innerHeight * 4)));
   
@@ -40,9 +40,9 @@ export function Hero({ onRegisterClick }: HeroProps) {
       />
       <div className="absolute inset-0 pointer-events-none" style={{ background: 'var(--gradient-hero)' }} />
       <div className="relative z-10 container text-center animate-enter px-6">
-        <p className="uppercase tracking-[0.3em] text-secondary/90 mb-2">{siteConfig.tagline}</p>
         <h1 className="font-decorative text-5xl md:text-7xl lg:text-8xl font-bold leading-none mb-4" style={{ color: '#FF1800' }}>MISSION VEERANGANA</h1>
-        <p className="max-w-2xl mx-auto text-muted-foreground">Practical self‑defence workshops that build awareness, confidence, and the courage to act.</p>
+        <p className="uppercase tracking-[0.3em] text-secondary/90 mb-2">{siteConfig.tagline}</p>
+        <p className="mx-auto text-muted-foreground whitespace-nowrap">Practical self‑defence workshops that build awareness, confidence, and the courage to act.</p>
         <div className="mt-8 flex items-center justify-center gap-4">
           <button
             onClick={onRegisterClick}

@@ -19,7 +19,7 @@ export const siteConfig = {
     endTime: "06:00 PM",
     location: "Block-B Auditorium",
     city: "Gurugram",
-    organizer: "Mission Veerangana",
+    organizer: "Mission Veerangana, Amity University Haryana",
   },
 };
 
