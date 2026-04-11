@@ -4,7 +4,7 @@
 import { Registration } from '@/config/site';
 
 // Backend API base URL
-const API_BASE_URL = import.meta.env.VITE_API_URL || 'http://localhost:3001/api';
+const API_BASE_URL = import.meta.env.VITE_API_URL || 'https://mission-veerangana-site-backend.onrender.com:10000/api';
 
 export async function submitRegistration(data: Omit<Registration, 'id' | 'createdAt'>): Promise<{ success: boolean; error?: string }> {
   try {
